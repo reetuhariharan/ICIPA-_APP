@@ -1,0 +1,15 @@
+
+============================
+Candidate: reetu
+Score: 0
+Weak Topics:
+- Arrays
+- Dynamic Programming
+- Graphs
+
+============================
+Candidate: sai
+Score: 1
+Weak Topics:
+- Dynamic Programming
+- Graphs
